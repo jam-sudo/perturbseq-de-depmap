@@ -111,7 +111,7 @@ Across all included essential-screen targets, the median number of DE genes per 
 
 ## Reproduce the analysis
 
-I reviewed the analysis code.
+The R and Python scripts in this repository reproduce the analyses and figures.
 
 Place the two [raw single-cell files](data/README_data.md) in `data/raw/`. The analysis used R 4.6.1 with edgeR 4.10.7 and Python 3.12.14 with NumPy 2.5.5 and h5py 3.16.0. Run from the project root. Choose a fresh run directory. The optional final R argument sets the number of workers (default 1).
 
